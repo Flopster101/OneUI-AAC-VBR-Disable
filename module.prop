@@ -1,0 +1,6 @@
+id=samsung_aac_vbr_disable
+name=Samsung Bluetooth AAC VBR Disable
+version=1.0.0
+versionCode=1
+author=Flopster101
+description=Disables Samsung AAC VBR on OneUI devices.
