@@ -1,3 +1,5 @@
+#!/system/bin/sh
+
 ui_print "*******************************"
 ui_print " Samsung Bluetooth AAC VBR Disable"
 ui_print "*******************************"
@@ -63,3 +65,6 @@ ui_print "- Patched ($(wc -c < "$DST") bytes)"
 set_perm_recursive "$MODPATH" 0 0 0755 0644
 set_perm "$MODPATH/post-fs-data.sh" 0 0 0755
 set_perm "$MODPATH/service.sh"      0 0 0755
+set_perm "$MODPATH/boot-completed.sh" 0 0 0755
+set_perm "$MODPATH/action.sh" 0 0 0755
+set_perm "$MODPATH/lib/common.sh" 0 0 0755
