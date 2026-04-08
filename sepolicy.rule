@@ -1,0 +1,2 @@
+allow su bluetooth_data_file:dir { getattr search open read write add_name remove_name };
+allow su bluetooth_data_file:file { getattr open read write append create unlink rename setattr };
